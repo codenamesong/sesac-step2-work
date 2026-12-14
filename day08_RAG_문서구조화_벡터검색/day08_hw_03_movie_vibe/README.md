@@ -78,10 +78,10 @@ day08_hw_03_movie_vibe/
 - [v] Codex 요청(비교 실험): "영화 10편을 골라 줄거리만 넣은 글과 네가 추천한 조합 글을 solar-embedding-2 로 각각 임베딩하고, 내가 정한 질문 2개로 찾은 상위 3편을 나란히 보여 줘"
 - [v] Codex 요청(메타데이터): "사용자가 질문에 넣을 조건으로 거르려면 어떤 필드를 metadata 에 어떤 값의 종류로 넣어야 하는지 추천해 줘"
 - [v] 05절에 기술적 의사결정 적기
-- [ ] Codex 요청(구현 계획): "정한 글과 metadata 로 영화마다 Document 를 만들어 outputs 에 저장하는 구현 계획을 보여 줘"
-- [ ] 계획을 읽고 승인한 뒤 구현
-- [ ] Codex 요청(결과 확인): "첫 Document 를 그대로 보여 주고 Document 수가 모은 영화 수와 같은지, metadata 값의 종류가 정한 대로인지 알려 줘"
-- [ ] commit
+- [v] Codex 요청(구현 계획): "정한 글과 metadata 로 영화마다 Document 를 만들어 outputs 에 저장하는 구현 계획을 보여 줘"
+- [v] 계획을 읽고 승인한 뒤 구현
+- [v] Codex 요청(결과 확인): "첫 Document 를 그대로 보여 주고 Document 수가 모은 영화 수와 같은지, metadata 값의 종류가 정한 대로인지 알려 줘"
+- [v] commit
 
 ### 4단계 임베딩과 적재
 
