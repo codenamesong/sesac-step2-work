@@ -1,0 +1,383 @@
+[
+  {
+    "name": "미션 A 뜻으로만",
+    "query": "가족이 함께 볼 영화",
+    "filter": null,
+    "all_match": null,
+    "results": [
+      {
+        "title": "눈 둘 데가 없네",
+        "release_date": "2026-10-21",
+        "genres": [
+          "드라마"
+        ],
+        "rating": 6.0,
+        "vote_count": 1,
+        "similarity": 0.605
+      },
+      {
+        "title": "아더 마미",
+        "release_date": "2026-11-18",
+        "genres": [
+          "공포"
+        ],
+        "rating": 6.587,
+        "vote_count": 784,
+        "similarity": 0.558
+      },
+      {
+        "title": "비광",
+        "release_date": "2026-09-02",
+        "genres": [
+          "범죄",
+          "드라마"
+        ],
+        "rating": 6.5,
+        "vote_count": 4,
+        "similarity": 0.552
+      },
+      {
+        "title": "경주기행",
+        "release_date": "2026-08-26",
+        "genres": [
+          "드라마",
+          "미스터리",
+          "범죄",
+          "스릴러"
+        ],
+        "rating": 7.382,
+        "vote_count": 17,
+        "similarity": 0.549
+      },
+      {
+        "title": "극장의 시간들",
+        "release_date": "2026-03-18",
+        "genres": [
+          "드라마"
+        ],
+        "rating": 5.333,
+        "vote_count": 3,
+        "similarity": 0.549
+      }
+    ]
+  },
+  {
+    "name": "미션 B 조건 하나",
+    "query": "가족이 함께 볼 영화",
+    "filter": {
+      "genres": {
+        "$contains": "가족"
+      }
+    },
+    "all_match": true,
+    "results": [
+      {
+        "title": "사랑의 하츄핑: 고래보석의 전설",
+        "release_date": "2026-08-05",
+        "genres": [
+          "애니메이션",
+          "가족",
+          "모험",
+          "판타지"
+        ],
+        "rating": 9.5,
+        "vote_count": 1,
+        "similarity": 0.514
+      },
+      {
+        "title": "극장판 짱구는 못말려: 기기괴괴! 나의 요괴 바캉스",
+        "release_date": "2026-12-03",
+        "genres": [
+          "모험",
+          "애니메이션",
+          "코미디",
+          "가족",
+          "판타지"
+        ],
+        "rating": 10.0,
+        "vote_count": 2,
+        "similarity": 0.501
+      },
+      {
+        "title": "슈퍼 마리오 갤럭시",
+        "release_date": "2026-04-29",
+        "genres": [
+          "가족",
+          "코미디",
+          "모험",
+          "판타지",
+          "애니메이션"
+        ],
+        "rating": 8.149,
+        "vote_count": 4069,
+        "similarity": 0.501
+      },
+      {
+        "title": "미니언즈 & 몬스터즈",
+        "release_date": "2026-07-15",
+        "genres": [
+          "모험",
+          "애니메이션",
+          "코미디",
+          "가족",
+          "판타지"
+        ],
+        "rating": 7.499,
+        "vote_count": 1461,
+        "similarity": 0.483
+      },
+      {
+        "title": "맘보 점보",
+        "release_date": "2026-06-03",
+        "genres": [
+          "애니메이션",
+          "모험",
+          "가족"
+        ],
+        "rating": 6.2,
+        "vote_count": 5,
+        "similarity": 0.476
+      }
+    ]
+  },
+  {
+    "name": "미션 C $and와 $or",
+    "query": "가족이 함께 볼 영화",
+    "filter": {
+      "$and": [
+        {
+          "$or": [
+            {
+              "genres": {
+                "$contains": "가족"
+              }
+            },
+            {
+              "genres": {
+                "$contains": "애니메이션"
+              }
+            }
+          ]
+        },
+        {
+          "rating": {
+            "$gte": 7
+          }
+        }
+      ]
+    },
+    "all_match": true,
+    "results": [
+      {
+        "title": "사랑의 하츄핑: 고래보석의 전설",
+        "release_date": "2026-08-05",
+        "genres": [
+          "애니메이션",
+          "가족",
+          "모험",
+          "판타지"
+        ],
+        "rating": 9.5,
+        "vote_count": 1,
+        "similarity": 0.513
+      },
+      {
+        "title": "극장판 짱구는 못말려: 기기괴괴! 나의 요괴 바캉스",
+        "release_date": "2026-12-03",
+        "genres": [
+          "모험",
+          "애니메이션",
+          "코미디",
+          "가족",
+          "판타지"
+        ],
+        "rating": 10.0,
+        "vote_count": 2,
+        "similarity": 0.5
+      },
+      {
+        "title": "슈퍼 마리오 갤럭시",
+        "release_date": "2026-04-29",
+        "genres": [
+          "가족",
+          "코미디",
+          "모험",
+          "판타지",
+          "애니메이션"
+        ],
+        "rating": 8.149,
+        "vote_count": 4069,
+        "similarity": 0.5
+      },
+      {
+        "title": "미니언즈 & 몬스터즈",
+        "release_date": "2026-07-15",
+        "genres": [
+          "모험",
+          "애니메이션",
+          "코미디",
+          "가족",
+          "판타지"
+        ],
+        "rating": 7.499,
+        "vote_count": 1461,
+        "similarity": 0.482
+      },
+      {
+        "title": "퍼피 구조대: 더 다이노 무비",
+        "release_date": "2026-08-13",
+        "genres": [
+          "애니메이션",
+          "모험",
+          "가족",
+          "판타지",
+          "코미디"
+        ],
+        "rating": 8.137,
+        "vote_count": 212,
+        "similarity": 0.475
+      }
+    ]
+  },
+  {
+    "name": "확인 1 필터 없음",
+    "query": "봄에 개봉한 평점 7점 이상 영화",
+    "filter": null,
+    "all_match": null,
+    "results": [
+      {
+        "title": "내 이름은",
+        "release_date": "2026-04-15",
+        "genres": [
+          "드라마"
+        ],
+        "rating": 7.8,
+        "vote_count": 4,
+        "similarity": 0.518
+      },
+      {
+        "title": "올 그린스",
+        "release_date": "2026-05-06",
+        "genres": [
+          "코미디",
+          "드라마"
+        ],
+        "rating": 7.4,
+        "vote_count": 8,
+        "similarity": 0.517
+      },
+      {
+        "title": "와일드 호스 나인",
+        "release_date": "2026-11-04",
+        "genres": [
+          "코미디",
+          "범죄",
+          "스릴러"
+        ],
+        "rating": 7.907,
+        "vote_count": 415,
+        "similarity": 0.507
+      },
+      {
+        "title": "극장의 시간들",
+        "release_date": "2026-03-18",
+        "genres": [
+          "드라마"
+        ],
+        "rating": 5.333,
+        "vote_count": 3,
+        "similarity": 0.489
+      },
+      {
+        "title": "하트 오브 비스트",
+        "release_date": "2026-10-28",
+        "genres": [
+          "모험",
+          "스릴러"
+        ],
+        "rating": 7.915,
+        "vote_count": 1532,
+        "similarity": 0.487
+      }
+    ]
+  },
+  {
+    "name": "확인 2 필터 있음",
+    "query": "봄에 개봉한 평점 7점 이상 영화",
+    "filter": {
+      "$and": [
+        {
+          "release_month": {
+            "$in": [
+              3,
+              4,
+              5
+            ]
+          }
+        },
+        {
+          "rating": {
+            "$gte": 7
+          }
+        }
+      ]
+    },
+    "all_match": true,
+    "results": [
+      {
+        "title": "내 이름은",
+        "release_date": "2026-04-15",
+        "genres": [
+          "드라마"
+        ],
+        "rating": 7.8,
+        "vote_count": 4,
+        "similarity": 0.518
+      },
+      {
+        "title": "올 그린스",
+        "release_date": "2026-05-06",
+        "genres": [
+          "코미디",
+          "드라마"
+        ],
+        "rating": 7.4,
+        "vote_count": 8,
+        "similarity": 0.517
+      },
+      {
+        "title": "리마인더스 오브 힘",
+        "release_date": "2026-05-27",
+        "genres": [
+          "로맨스",
+          "드라마"
+        ],
+        "rating": 7.723,
+        "vote_count": 485,
+        "similarity": 0.486
+      },
+      {
+        "title": "극장판 내 마음의 위험한 녀석",
+        "release_date": "2026-05-21",
+        "genres": [
+          "애니메이션",
+          "로맨스"
+        ],
+        "rating": 8.0,
+        "vote_count": 11,
+        "similarity": 0.475
+      },
+      {
+        "title": "프로텍터",
+        "release_date": "2026-03-25",
+        "genres": [
+          "액션",
+          "스릴러"
+        ],
+        "rating": 8.358,
+        "vote_count": 653,
+        "similarity": 0.473
+      }
+    ]
+  }
+]
