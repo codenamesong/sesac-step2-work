@@ -3,6 +3,7 @@
 from dotenv import load_dotenv
 from langchain_core.prompts import ChatPromptTemplate
 from langchain_upstage import ChatUpstage
+import streamlit as st
 
 from search_chunks import search_chunks
 from store_chunks import create_vector_store
@@ -24,9 +25,25 @@ ANSWER_PROMPT = ChatPromptTemplate.from_messages(
 )
 
 
+@st.cache_resource
+def get_vector_store():
+    """앱이 실행되는 동안 Chroma와 임베딩 객체를 재사용합니다."""
+    return create_vector_store()
+
+
+@st.cache_resource
+def get_answer_model():
+    """앱이 실행되는 동안 Solar 채팅 모델을 재사용합니다."""
+    load_dotenv()
+    return ChatUpstage(
+        model="solar-mini-4-5",
+        base_url="https://api.upstage.ai/v1",
+    )
+
+
 def answer_question(question, section=None):
     """질문을 검색하고 검색된 청크만 근거로 답을 만듭니다."""
-    vector_store = create_vector_store()
+    vector_store = get_vector_store()
     matches = search_chunks(vector_store, question, section=section)
     if not matches:
         return "답변: 안내서에서 확인할 수 없습니다.\n근거: 없음"
@@ -37,12 +54,7 @@ def answer_question(question, section=None):
         for rank, (document, _similarity) in enumerate(matches, start=1)
     )
 
-    load_dotenv()
-    llm = ChatUpstage(
-        model="solar-mini-4-5",
-        base_url="https://api.upstage.ai/v1",
-    )
-    response = (ANSWER_PROMPT | llm).invoke(
+    response = (ANSWER_PROMPT | get_answer_model()).invoke(
         {"question": question, "context": context}
     )
     if "안내서에서 확인할 수 없습니다." in response.content:
