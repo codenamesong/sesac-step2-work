@@ -5,6 +5,7 @@
 
 import json
 import re
+from functools import cache
 from pathlib import Path
 from typing import Literal, Optional
 
@@ -51,6 +52,7 @@ PROMPT = ChatPromptTemplate.from_messages(
 )
 
 
+@cache  # 처음 한 번만 만들고, 다음부터는 같은 것을 돌려줍니다
 def get_model():
     load_dotenv()
     return ChatUpstage(model="solar-mini-4-5", temperature=0)

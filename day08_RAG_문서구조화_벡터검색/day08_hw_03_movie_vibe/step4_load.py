@@ -3,6 +3,8 @@
 이 폴더에서 실행합니다: uv run python step4_load.py
 """
 
+from functools import cache
+
 from dotenv import load_dotenv
 from langchain_chroma import Chroma
 from langchain_upstage import UpstageEmbeddings
@@ -10,6 +12,7 @@ from langchain_upstage import UpstageEmbeddings
 from step3_documents import load_documents
 
 
+@cache  # 처음 한 번만 열고, 다음부터는 같은 것을 돌려줍니다
 def get_vector_store():
     """영화를 저장하는 Chroma 를 엽니다. 뒤 단계도 이 함수를 씁니다."""
     load_dotenv()
