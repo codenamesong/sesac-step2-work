@@ -30,9 +30,9 @@ def index_documents(store):
     store.add_documents(documents, ids=[doc.id for doc in documents])
 
 
-def semantic_search(store, query, k=3):
-    """(Document, 유사도) 목록을 돌려줍니다. 유사도는 1에 가까울수록 비슷합니다."""
-    return store.similarity_search_with_relevance_scores(query, k=k)
+def semantic_search(store, query, k=3, where=None):
+    """(Document, 유사도) 목록을 돌려줍니다. 유사도는 1에 가까울수록 비슷합니다. where 가 있으면 그 조건에 맞는 영화 안에서 찾습니다."""
+    return store.similarity_search_with_relevance_scores(query, k=k, filter=where)
 
 
 if __name__ == "__main__":
