@@ -1,0 +1,3 @@
+﻿setting,Faithfulness,Answer Relevancy,Answer Correctness,Context Precision,Context Recall,Context Relevancy
+5단계 베이스라인(판사 모델),0.856,0.888,0.766,0.826,0.816,0.25
+하이브리드만(판사 모델),0.931,0.966,0.949,1.0,1.0,0.559
