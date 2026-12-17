@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="880" viewBox="0 0 1280 880" role="img" aria-labelledby="title desc">
+<title id="title">1단계 컴파일 그래프: 영어 노드명과 한글 역할</title>
+<desc id="desc">LangGraph 1단계의 실제 노드와 연결을 표시한다. 각 영어 노드명 아래에 한글 역할을 쓴다.</desc>
+<defs>
+  <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#52647e"/></marker>
+  <style>
+    text{font-family:Arial,"Malgun Gothic",sans-serif;fill:#17243a}.title{font-size:30px;font-weight:700}.subtitle{font-size:17px;fill:#57657a}.node{fill:#f6f2ff;stroke:#8660d8;stroke-width:2.2}.terminal{fill:#f0eff5;stroke:#8d879a;stroke-width:2.2}.start{fill:#eef7ef;stroke:#45855d;stroke-width:2.2}.id{font-size:18px;font-weight:700}.ko{font-size:19px;fill:#3f5068}.edge{fill:none;stroke:#52647e;stroke-width:2.2;marker-end:url(#arrow)}.branch{font-size:16px;fill:#465a76}
+  </style>
+</defs>
+<rect width="1280" height="880" fill="#fbfcff"/>
+<text x="48" y="52" class="title">1단계 컴파일 그래프 · Node names and Korean roles</text>
+<text x="48" y="82" class="subtitle">영어는 코드의 노드 이름이고, 아래 한글은 각 노드의 역할입니다.</text>
+<!-- connectors -->
+<path class="edge" d="M640 153 V205"/>
+<path class="edge" d="M640 295 V340 H150 V390"/>
+<path class="edge" d="M640 295 V340 H470 V390"/>
+<path class="edge" d="M640 295 V340 H790 V390"/>
+<path class="edge" d="M640 295 V340 H1110 V390"/>
+<text x="165" y="365" class="branch">결과 요청</text>
+<text x="485" y="365" class="branch">면접 답변</text>
+<text x="805" y="365" class="branch">면접관 선택</text>
+<text x="1125" y="365" class="branch">잡담</text>
+<path class="edge" d="M790 480 V570"/>
+<path class="edge" d="M150 480 V720 H590"/>
+<path class="edge" d="M470 480 V660 H610"/>
+<path class="edge" d="M790 660 V720"/>
+<path class="edge" d="M1110 480 V720 H690"/>
+<!-- nodes -->
+<ellipse cx="640" cy="125" rx="105" ry="34" class="start"/>
+<text x="640" y="119" text-anchor="middle" class="id">__start__</text>
+<text x="640" y="145" text-anchor="middle" class="ko">시작</text>
+<rect x="520" y="205" width="240" height="90" rx="14" class="node"/>
+<text x="640" y="241" text-anchor="middle" class="id">classify_intent</text>
+<text x="640" y="273" text-anchor="middle" class="ko">발화 분류</text>
+<rect x="30" y="390" width="240" height="90" rx="14" class="node"/>
+<text x="150" y="426" text-anchor="middle" class="id">report_placeholder</text>
+<text x="150" y="458" text-anchor="middle" class="ko">결과 리포트 자리 표시</text>
+<rect x="350" y="390" width="240" height="90" rx="14" class="node"/>
+<text x="470" y="426" text-anchor="middle" class="id">score_answer_placeholder</text>
+<text x="470" y="458" text-anchor="middle" class="ko">답변 채점 자리 표시</text>
+<rect x="670" y="390" width="240" height="90" rx="14" class="node"/>
+<text x="790" y="426" text-anchor="middle" class="id">select_interviewer</text>
+<text x="790" y="458" text-anchor="middle" class="ko">면접관 고르기</text>
+<rect x="990" y="390" width="240" height="90" rx="14" class="node"/>
+<text x="1110" y="426" text-anchor="middle" class="id">small_talk_placeholder</text>
+<text x="1110" y="458" text-anchor="middle" class="ko">잡담 응답 자리 표시</text>
+<rect x="670" y="570" width="240" height="90" rx="14" class="node"/>
+<text x="790" y="606" text-anchor="middle" class="id">ask_question_placeholder</text>
+<text x="790" y="638" text-anchor="middle" class="ko">면접 질문 자리 표시</text>
+<ellipse cx="640" cy="760" rx="105" ry="32" class="terminal"/>
+<text x="640" y="755" text-anchor="middle" class="id">__end__</text>
+<text x="640" y="780" text-anchor="middle" class="ko">종료</text>
+</svg>

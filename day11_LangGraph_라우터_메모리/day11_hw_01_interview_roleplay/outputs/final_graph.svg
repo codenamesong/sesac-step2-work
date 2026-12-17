@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1700" height="1020" viewBox="0 0 1700 1020" role="img" aria-labelledby="title desc">
+<title id="title">최종 선택한 면접 롤플레잉 그래프 구조도</title>
+<desc id="desc">발화 분류 결과에 따라 면접관 선택, 답변 채점, 잡담, 결과 요청으로 분기한다. 답변 채점 뒤 5라운드 여부를 확인해 다음 질문 또는 결과 리포트로 보낸다.</desc>
+<defs>
+  <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#536784"/></marker>
+  <style>
+    text{font-family:Arial,"Malgun Gothic",sans-serif;fill:#18243a}.node{fill:#fff;stroke:#4568c5;stroke-width:2.4}.model{fill:#eff4ff}.decision{fill:#fff6df;stroke:#c28a19;stroke-width:2.4}.start{fill:#e5f5eb;stroke:#33835a;stroke-width:2.4}.end{fill:#f1f2f5;stroke:#8992a2;stroke-width:2.4}.edge{fill:none;stroke:#536784;stroke-width:2.2;marker-end:url(#arrow)}.bus{fill:none;stroke:#9ba8bd;stroke-width:2}.label{font-size:17px;fill:#33445e}.title{font-size:31px;font-weight:700}.sub{font-size:17px;fill:#56647a}.boxhead{font-size:21px;font-weight:700}.boxsub{font-size:16px;fill:#536078}
+  </style>
+</defs>
+<rect width="1700" height="1020" fill="#f6f8fc"/>
+<text x="60" y="58" class="title">면접 롤플레잉 · 최종 선택한 그래프 구조도 (안 A)</text>
+<text x="60" y="88" class="sub">발화 유형 분류와 5라운드 완료 여부를 조건 분기로 처리합니다.</text>
+<!-- connector paths, drawn behind nodes -->
+<path class="edge" d="M160 488 H225"/>
+<path class="bus" d="M445 488 H485 M485 155 V830"/>
+<path class="edge" d="M485 155 H540"/>
+<path class="edge" d="M770 155 H900"/>
+<path class="edge" d="M1150 155 H1448"/>
+<path class="edge" d="M485 375 H540"/>
+<path class="edge" d="M760 375 H785"/>
+<path class="edge" d="M945 375 H1020 V325 H1100"/>
+<path class="edge" d="M945 405 H1020 V520 H1100"/>
+<path class="edge" d="M1330 325 H1448"/>
+<path class="edge" d="M1360 520 H1448"/>
+<path class="edge" d="M485 675 H540"/>
+<path class="edge" d="M760 675 H900"/>
+<path class="edge" d="M485 830 H1030 V520 H1100"/>
+<!-- branch labels -->
+<text x="495" y="140" class="label">면접관 선택</text>
+<text x="495" y="360" class="label">답변</text>
+<text x="495" y="660" class="label">잡담</text>
+<text x="495" y="815" class="label">결과 요청</text>
+<text x="965" y="350" class="label">5라운드 미만</text>
+<text x="965" y="455" class="label">5라운드 완료</text>
+<!-- main entry -->
+<ellipse cx="105" cy="488" rx="55" ry="34" class="start"/>
+<text x="105" y="495" text-anchor="middle" class="boxhead">START</text>
+<polygon points="335,425 445,488 335,551 225,488" class="decision"/>
+<text x="335" y="482" text-anchor="middle" class="boxhead">발화 분류</text>
+<text x="335" y="506" text-anchor="middle" class="boxsub">Jev · Choice</text>
+<!-- interviewer route -->
+<rect x="540" y="105" width="230" height="100" rx="14" class="node"/>
+<text x="655" y="148" text-anchor="middle" class="boxhead">면접관 고르기</text>
+<text x="655" y="176" text-anchor="middle" class="boxsub">Jev · Choice</text>
+<rect x="900" y="105" width="250" height="100" rx="14" class="node model"/>
+<text x="1025" y="148" text-anchor="middle" class="boxhead">면접 질문</text>
+<text x="1025" y="176" text-anchor="middle" class="boxsub">Solar · 회사/직무/관점 반영</text>
+<!-- answer route -->
+<rect x="540" y="325" width="220" height="100" rx="14" class="node model"/>
+<text x="650" y="368" text-anchor="middle" class="boxhead">답변 채점</text>
+<text x="650" y="396" text-anchor="middle" class="boxsub">Solar · 1~5점, 잘한 점, 고칠 점</text>
+<polygon points="865,310 945,375 865,440 785,375" class="decision"/>
+<text x="865" y="370" text-anchor="middle" class="boxhead">라운드</text>
+<text x="865" y="395" text-anchor="middle" class="boxsub">분기</text>
+<rect x="1100" y="280" width="230" height="90" rx="14" class="node model"/>
+<text x="1215" y="318" text-anchor="middle" class="boxhead">다음 면접 질문</text>
+<text x="1215" y="344" text-anchor="middle" class="boxsub">Solar · 다음 라운드</text>
+<rect x="1100" y="470" width="260" height="100" rx="14" class="node model"/>
+<text x="1230" y="513" text-anchor="middle" class="boxhead">결과 리포트</text>
+<text x="1230" y="541" text-anchor="middle" class="boxsub">Solar · 결과 요청 또는 5라운드 완료</text>
+<!-- smalltalk -->
+<rect x="540" y="625" width="220" height="100" rx="14" class="node model"/>
+<text x="650" y="668" text-anchor="middle" class="boxhead">잡담 응답</text>
+<text x="650" y="696" text-anchor="middle" class="boxsub">Solar</text>
+<!-- end points -->
+<ellipse cx="1505" cy="155" rx="55" ry="34" class="end"/><text x="1505" y="162" text-anchor="middle" class="boxhead">END</text>
+<ellipse cx="1505" cy="325" rx="55" ry="34" class="end"/><text x="1505" y="332" text-anchor="middle" class="boxhead">END</text>
+<ellipse cx="1505" cy="520" rx="55" ry="34" class="end"/><text x="1505" y="527" text-anchor="middle" class="boxhead">END</text>
+<ellipse cx="955" cy="675" rx="55" ry="34" class="end"/><text x="955" y="682" text-anchor="middle" class="boxhead">END</text>
+<!-- persistence note -->
+<rect x="60" y="930" width="1580" height="52" rx="12" fill="#e9edf5"/>
+<text x="850" y="963" text-anchor="middle" class="label">SqliteSaver 체크포인터 · 각 세션은 고유 thread_id로 회사, 직무, 면접관, 대화, 라운드, 점수를 저장하고 다시 이어 갑니다.</text>
+</svg>
